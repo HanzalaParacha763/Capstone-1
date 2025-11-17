@@ -1,0 +1,301 @@
+/* Font MONO */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+:root {
+    --primary-color: #FCB72B;
+    --dark-blue: #495567;
+    --darker-blue: #2C3E50;
+    --dim-grey: #939CAA;
+    --white: #FFFFFF;
+    --light-grey: #E5ECF4;
+    --off-white: #f2f5f9;
+    --footer: #333A44;
+    --font-mono: 'Space Mono', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.6 !important;
+    color: var(--dark-blue);
+    overflow-x: hidden !important;
+}
+
+.font-mono{
+    font-family: var(--font-mono) !important;
+}
+
+/* Background Color */
+.bg-primary-color{
+    background-color: var(--primary-color) !important;
+}
+.bg-off-white{
+    background-color: var(--off-white);
+}
+.bg-dark-blue{
+    background-color: var(--dark-blue) !important;
+}
+.bg-darker-blue{
+    background-color: var(--darker-blue) !important;
+}
+.bg-light-grey{
+    background-color: var(--light-grey) !important;
+}
+.bg-transparent{
+    background-color: transparent !important;
+}
+.bg-footer{
+    background-color: var(--footer);
+}
+
+/* Font Colors */
+.font-darker-blue{
+    color: var(--darker-blue);
+}
+.font-dark-blue{
+    color: var(--dark-blue) !important;
+}
+.font-dim-grey{
+    color: var(--dim-grey) !important;
+}
+
+/* Active Pages */
+.active{
+    color: var(--primary-color) !important;
+}
+
+/* Borders */
+.border-primary{
+    border: 1px solid var(--primary-color) !important;
+}
+
+/* Font Sizes */
+.h1{
+    font-size: 56px;
+    word-spacing: 2.5px;
+}
+.h2{
+    font-size: 48px;
+    word-spacing: 2.14px;
+}
+.h3{
+    font-size: 40px;
+    word-spacing: 1.79px;
+}
+.h4{
+    font-size: 24px;
+    word-spacing: 1.07px;
+}
+/* Font Weight */
+.fw-600{
+    font-weight: 600 !important;
+}
+
+
+
+/* Custom Styles */
+.navbar .nav-link:hover{
+    color: var(--primary-color) !important;
+}
+
+.hero{
+    background-color: #2c3e50d2;
+    position: relative;
+}
+.hero::after{
+    position: absolute;
+    content: "";
+    width: 100% !important;
+    height: 100% !important;
+    top: 0;
+    left: 0;
+    background: url(./assets/bg-home-header.webp) !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    z-index: -1;
+}
+.about{
+    background-color: #2c3e50d2;
+    position: relative;
+}
+.about::after{
+    position: absolute;
+    content: "";
+    width: 100% !important;
+    height: 100% !important;
+    top: 0;
+    left: 0;
+    background: url(./assets/other-hero-bg.webp) !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    z-index: -1;
+}
+.div-round{
+    width: 445px !important;
+    height: 445px !important;
+}
+.img-after-right{
+    position: absolute;
+    left: 90%;
+}
+.img-after-left{
+    position: absolute;
+    right: 90%;
+}
+.button{
+    background-color: var(--primary-color) !important;
+    color: var(--white) !important;
+    border: 2px solid var(--primary-color) !important;
+    font-weight: 700 !important;
+}
+.button:hover{
+    background-color: transparent !important;
+    color: var(--primary-color) !important;
+}
+/* App Store Buttons */
+.app-store-btn {
+    background-color: #f8f9fa !important;
+    border: 1px solid #dee2e6 !important;
+    color: #495057 !important;
+    transition: all 0.3s ease !important;
+    min-width: 140px !important;
+    height: 50px !important;
+}
+.app-store-btn svg {
+    width: 24px !important;
+    height: 24px !important;
+    flex-shrink: 0 !important;
+}
+.app-store-btn .small {
+    font-size: 10px !important;
+    line-height: 1.2 !important;
+    margin-bottom: 2px !important;
+}
+.app-store-btn .fw-bold {
+    font-size: 14px !important;
+    line-height: 1.2 !important;
+}
+.app-store-divider {
+    width: 1px !important;
+    height: 30px !important;
+    background: linear-gradient(45deg, #495057 25%, transparent 25%, transparent 75%, #495057 75%, #495057) !important;
+    background-size: 4px 4px !important;
+    margin: 0 8px !important;
+}
+.footer-circles{
+    position: absolute !important;
+    top: 49% !important;
+    left: 49% !important;
+}
+.our-value-img{
+    width: 240px !important;
+    height: 240px !important;
+}
+.our-value-img-serial{
+    position: absolute !important;
+    bottom: -15% !important;
+    left: 33% !important;
+}
+.svg-arrow-right{
+    left: 10% !important;
+}
+
+/* Media Queries */
+
+/* For lager screens that 1980px */
+@media (width > 1980px){
+    .svg-arrow-right{
+        left: 40% !important;
+    }
+    .footer-circles{
+        left: 62% !important;
+    }
+}
+@media (min-width: 1024px) and (max-width: 1440px){
+    .footer-circles{
+        left: 33% !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+    .div-round {
+        width: 380px !important;
+        height: 380px !important;
+    }
+    .img-after-right{
+        left: 95% !important;
+    }
+    .img-after-left{
+        right: 95% !important;
+    }
+    .footer-circles {
+        top: 49% !important;
+        left: 0% !important;
+    }
+     
+}
+@media (min-width: 576px) and  (max-width : 768px) {
+    .div-round {
+            width: 400px !important;
+            height: 400px !important;
+    }
+    .footer-circles {
+        top: 58% !important;
+        left: -44% !important;
+    }
+    
+}
+@media (max-width: 576px) {
+    .app-store-btn {
+        min-width: 120px !important;
+        height: 45px !important;
+        padding: 8px 12px !important;
+    }
+    
+    .app-store-btn svg {
+        width: 20px !important;
+        height: 20px !important;
+    }
+    
+    .app-store-btn .small {
+        font-size: 9px !important;
+    }
+    
+    .app-store-btn .fw-bold {
+        font-size: 12px !important;
+    }
+        .div-round {
+            width: 300px !important;
+            height: 300px !important;
+    }
+    .footer-circles {
+        top: 50% !important;
+        left: -58% !important;
+    }
+    .h1 {
+        font-size: 40px !important;
+        word-spacing: 1.79px !important;
+    }
+    .h3{
+        font-size: 24px !important;
+        word-spacing: 1.07px !important;
+    }
+    .h4{
+        font-size: 1.25rem;
+    }
+    .h5{
+        font-size: 1rem;
+    }
+}
+@media (min-width: 992px) {
+    .w-lg-65 {
+        width: 65% !important;
+    }
+}
